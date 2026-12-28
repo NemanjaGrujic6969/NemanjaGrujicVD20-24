@@ -2,4 +2,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://www.tvoj-domen.com/sitemap.xml
+Sitemap: https://nemanjagrujic6969.github.io/NemanjaGrujicVD20-24/
